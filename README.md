@@ -1,4 +1,5 @@
 ☕ Coffee Order Builder
+
 A small vanilla JavaScript app that lets you build a coffee order and watch the cup update in real time. Built as a beginner-friendly tutorial project covering objects, arrays, the DOM, and events — no frameworks, no build step.
 
 Demo
@@ -8,6 +9,7 @@ Project structure
 index.html   – markup (radios, checkboxes, cup, summary)
 style.css    – layout, cup visuals, CSS variables
 script.js    – order state + update functions
+
 How it works
 A single order object holds the current selection. Two functions — updateCup() and updateSummary() — read from it and redraw the UI. Every input change writes to order and calls both functions.
 
